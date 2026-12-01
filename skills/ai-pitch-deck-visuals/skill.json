@@ -1,0 +1,14 @@
+{
+  "appSlug": "skill-ai-pitch-deck-visuals",
+  "workflowId": "cmw1k9l0j000el807xydym2br",
+  "model": "Run any LLM (anthropic/claude-haiku-4.5) for four slide prompts, then Seedream 5 Lite (generate:bytedance_seedream_v5_lite) x4 at landscape_16_9: slide 1 from its prompt, slides 2 to 4 with slide 1 as the look reference",
+  "inputs": {
+    "deck_outline": "text, up to 2000 characters, what the deck is for plus one line each for the cover, problem, product and closing slides",
+    "brand_style": "text, medium, palette (hex if known), light and mood",
+    "audience": "text, who sees the deck and in what setting"
+  },
+  "creditsPerRun": 43,
+  "outputsPerRun": 4,
+  "priceCheckedAt": "2026-11-04",
+  "testedAt": "2026-11-04"
+}
