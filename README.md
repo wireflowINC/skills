@@ -32,6 +32,7 @@ Claude Code skills for AI image generation and AI video generation, powered by W
 | [ai-poster-generator](skills/ai-poster-generator/) | A print-style event or promo poster with headline, date, venue and call to action spelled exactly, in two portrait layouts for client approval | Ideogram 4.5 | 38 (2 posters) | [Rooftop jazz night posters](skills/ai-poster-generator/examples/EXAMPLES.md) |
 | [cgi-ad-generator](skills/cgi-ad-generator/) | A fake out-of-home CGI ad from a product photo and an idea in plain words: the product giant in a real street, two stills and a 5 second vertical video with sound | Seedance 2.5 | 175 | [Giant noodle cup in Naples](skills/cgi-ad-generator/examples/EXAMPLES.md) |
 | [ai-pitch-deck-visuals](skills/ai-pitch-deck-visuals/) | Four matching 16:9 slide visuals (cover, problem, product, closing) for a client or investor deck from a short outline, no text, left side clear for titles | Seedream 5 Lite | 43 (4 slide images) | [Outdoor retailer agency pitch](skills/ai-pitch-deck-visuals/examples/EXAMPLES.md) |
+| [ai-tshirt-design-generator](skills/ai-tshirt-design-generator/) | Three print-ready t-shirt and merch graphics from one theme for print-on-demand stores | Recraft V4 | 42 | [Sourdough starter tees](skills/ai-tshirt-design-generator/examples/EXAMPLES.md) |
 | [Wireflow builder skill](https://github.com/wireflowINC/wireflow-skill) (advanced, API) | Build and run your own Wireflow workflows from Claude with an API key | Any | Varies | Separate repo |
 
 <!-- catalog:end -->

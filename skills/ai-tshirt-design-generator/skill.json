@@ -1,0 +1,15 @@
+{
+  "appSlug": "skill-ai-tshirt-design-generator",
+  "workflowId": "cmx44mwoj0005kz08snguxd5o",
+  "model": "Run any LLM (anthropic/claude-haiku-4.5) for three design prompts, then Recraft V4 (generate:recraft_v4) x3 at portrait_4_3, standard quality, each an isolated print graphic on a plain background",
+  "inputs": {
+    "theme": "text, up to 2000 characters, what the designs are about plus an optional slogan of five words or fewer in double quotes",
+    "style": "text, the look shared by all three designs",
+    "colors": "text, ink colors (hex if known), background color and ink limit",
+    "audience": "text, who wears it and where it sells"
+  },
+  "creditsPerRun": 42,
+  "outputsPerRun": 3,
+  "priceCheckedAt": "2026-12-01",
+  "testedAt": "2026-12-01"
+}
