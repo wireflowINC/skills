@@ -1,0 +1,14 @@
+{
+  "appSlug": "skill-ai-logo-animation",
+  "workflowId": "cmx5jhtx80005kz07k1f2ulqb",
+  "model": "Pixverse v6 (video:pixverse_v6_t2v), logo image on image_url as the first frame, duration 5, 720p, normal quality, no audio; the app sets 16:9 but the test clip followed the logo's shape (square logo in, 960x960 clip out)",
+  "inputs": {
+    "logo": "https image URL of the logo, the first frame of the clip (always send it)",
+    "motion_style": "text, up to 2000 characters, what moves around the logo and how it ends",
+    "background_color": "text, the backdrop color, best the same as the logo file's background"
+  },
+  "creditsPerRun": 45,
+  "outputsPerRun": 1,
+  "priceCheckedAt": "2026-12-02",
+  "testedAt": "2026-12-02"
+}
