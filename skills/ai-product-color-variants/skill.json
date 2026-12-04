@@ -1,0 +1,16 @@
+{
+  "appSlug": "skill-ai-product-color-variants",
+  "workflowId": "cmx5jo0th000dkz07tmcyhxau",
+  "model": "Nano Banana Lite (generate:nano_banana_lite) x4, image-to-image edit with the product photo as reference, frame follows the input",
+  "inputs": {
+    "product_photo": "image, https URL of one product photo in its current color",
+    "color_1": "text, up to 2000 characters, colorway 1: name, optional hex, which parts change",
+    "color_2": "text, up to 2000 characters, colorway 2",
+    "color_3": "text, up to 2000 characters, colorway 3",
+    "color_4": "text, up to 2000 characters, colorway 4"
+  },
+  "creditsPerRun": 64,
+  "outputsPerRun": 4,
+  "priceCheckedAt": "2026-12-02",
+  "testedAt": "2026-12-02"
+}
