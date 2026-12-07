@@ -35,6 +35,7 @@ Claude Code skills for AI image generation and AI video generation, powered by W
 | [ai-tshirt-design-generator](skills/ai-tshirt-design-generator/) | Three print-ready t-shirt and merch graphics from one theme for print-on-demand stores | Recraft V4 | 42 | [Sourdough starter tees](skills/ai-tshirt-design-generator/examples/EXAMPLES.md) |
 | [ai-logo-animation](skills/ai-logo-animation/) | Animate a static logo into a 5 second sting for video intros, outros and social posts | Pixverse v6 | 45 | [Upward candle wax sting](skills/ai-logo-animation/examples/EXAMPLES.md) |
 | [ai-product-color-variants](skills/ai-product-color-variants/) | One product photo into 4 colorway images: same shot, only the product color changes | Nano Banana Lite | 64 (4 images) | [A mug in four colors](skills/ai-product-color-variants/examples/EXAMPLES.md) |
+| [ai-image-upscaler-for-ecommerce](skills/ai-image-upscaler-for-ecommerce/) | Upscales up to 4 low-resolution product or supplier photos per run to twice the size, product unchanged | Crystal Upscaler | 24 | [Upscales](skills/ai-image-upscaler-for-ecommerce/examples/EXAMPLES.md) |
 | [Wireflow builder skill](https://github.com/wireflowINC/wireflow-skill) (advanced, API) | Build and run your own Wireflow workflows from Claude with an API key | Any | Varies | Separate repo |
 
 <!-- catalog:end -->

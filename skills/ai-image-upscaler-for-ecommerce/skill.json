@@ -1,0 +1,16 @@
+{
+  "appSlug": "skill-ai-image-upscaler-for-ecommerce",
+  "workflowId": "cmx6yyq1p0003l80840ubdrz8",
+  "model": "Crystal Upscaler (process:clarityai_crystal_upscaler), scale_factor 2, creativity 0, one node per photo slot",
+  "inputs": {
+    "product_photo_1": "https image URL of a product photo (always send it)",
+    "product_photo_2": "optional https image URL",
+    "product_photo_3": "optional https image URL",
+    "product_photo_4": "optional https image URL"
+  },
+  "creditsPerRun": 24,
+  "creditsPerPhoto": 6,
+  "measuredCredits": [24, 6],
+  "priceCheckedAt": "2026-12-03",
+  "testedAt": "2026-12-03"
+}
